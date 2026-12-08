@@ -46,7 +46,7 @@ enabled = true
 # Native borders replace the external borders startup command (ARGB -> RGBA).
 [borders]
 enabled = true
-width = 6
+width = 4
 active-color = '#8cf342cb'
 inactive-color = '#5d5d5d00'
 exclude-apps = [
