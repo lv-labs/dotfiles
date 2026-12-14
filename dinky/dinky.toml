@@ -7,6 +7,10 @@ follow-space-order = false
 default-layout = 'tiles'
 default-tiling = true
 
+# Move the mouse once display focus settles, including asynchronous Space switches.
+[hooks]
+focused-display-changed = 'move-mouse monitor-lazy-center'
+
 # PIA's menu bar popover should not switch to its previous workspace.
 [follow-app-activation]
 enabled = true
@@ -104,7 +108,7 @@ alt = 'left'
 
 [mode.main]
 alt-slash = 'layout h_tiles v_tiles'
-alt-comma = 'layout h_accordion v_accordion'
+alt-comma = 'layout v_accordion'
 alt-f = 'fullscreen'
 alt-shift-f = 'layout floating tiling'
 

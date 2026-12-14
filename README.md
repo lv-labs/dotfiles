@@ -126,10 +126,14 @@ and [commands](https://dinky.rodeo/commands/) references:
 - `cmd-left/right` traverse only the focused display's workspaces.
 - `alt-tab` runs the linked `focus-next-display.py` helper to cycle through
   connected displays, wrapping back to the first.
+  The `focused-display-changed` hook moves the mouse to the focused display's
+  centre once focus settles, unless it is already there. This also covers
+  `alt-1`–`alt-0` workspace shortcuts and other changes of monitor focus.
 - `alt-shift-left/right` move within the workspace. Use `alt-shift-tab` to move
   the focused window to the next display and follow it; Dinky cannot move an
   entire workspace to another display via a command.
-- `alt-slash` and `alt-comma` select tiles / accordion and toggle their orientation.
+- `alt-slash` selects tiles and toggles their orientation. `alt-comma` always
+  selects vertical accordion.
   Dinky's default tiles layout splits the focused tile along its longer side;
   AeroSpace's container normalization options have no direct config equivalent.
 - `alt-shift-c` is commented out because the centre-window script is missing;
