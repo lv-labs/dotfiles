@@ -156,8 +156,8 @@ alt-shift-0 = 'move-window-to-workspace 10'
 alt-shift-tab = 'move-window-to-display next --follow'
 alt-semicolon = 'mode service'
 
-# Restore only after recovering the original script and adapting it for Dinky.
-# alt-shift-c = 'exec-and-forget ~/.center-window.sh'
+# Center the focused floating window on its workspace display.
+alt-shift-c = 'exec-and-forget /usr/bin/python3 "$HOME/.config/dinky/center-window.py"'
 
 [mode.service]
 esc = ['reload-config', 'mode main']

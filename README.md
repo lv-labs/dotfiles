@@ -102,6 +102,7 @@ ln -s "$DOTFILES/ghostty" "$HOME/.config/ghostty"
 mkdir -p "$HOME/.config/dinky"
 ln -s "$DOTFILES/dinky/dinky.toml" "$HOME/.config/dinky/dinky.toml"
 ln -s "$DOTFILES/dinky/focus-next-display.py" "$HOME/.config/dinky/focus-next-display.py"
+ln -s "$DOTFILES/dinky/center-window.py" "$HOME/.config/dinky/center-window.py"
 ```
 
 Back up Dinky's generated `dinky.toml` before linking if it already exists.
@@ -136,8 +137,8 @@ and [commands](https://dinky.rodeo/commands/) references:
   selects vertical accordion.
   Dinky's default tiles layout splits the focused tile along its longer side;
   AeroSpace's container normalization options have no direct config equivalent.
-- `alt-shift-c` is commented out because the centre-window script is missing;
-  see the outstanding items below.
+- `alt-shift-c` centers the focused floating window on its workspace display,
+  shrinking it to fit when necessary. Tiled windows are left alone.
 
 The original `aerospace.toml` remains available for other Macs. To restore it,
 link it to `~/.aerospace.toml`; its startup command still requires `borders`.
